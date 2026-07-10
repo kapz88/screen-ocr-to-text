@@ -1,0 +1,17 @@
+# APIキー（絶対にコミットしない）
+api_keys.json
+
+# デバッグ・一時ファイル
+debug_capture.png
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
